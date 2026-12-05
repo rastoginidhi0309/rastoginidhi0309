@@ -1,41 +1,105 @@
 <h1 align="center">Hi there 👋, I'm Nidhi Rastogi</h1>
-<h3 align="center">A dedicated Frontend Developer from India.</h3>
+
+<h3 align="center">Aspiring Data Analyst | MIS Executive | BCA Graduate (2026) | Excel · SQL · Power BI</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2E9CCA&center=true&vCenter=true&width=600&lines=Aspiring+Data+Analyst;MIS+Executive+%7C+Excel+%26+SQL;Power+BI+Dashboards+%26+Reports;Turning+Data+into+Insights" />
+</p>
 
 ---
 
 ### 🚀 About Me
 
-- 🔭 I’m currently focused on Chat-Bot Development and Frontend Optimization.
-- 🌱 I’m constantly learning Machine Learning, Deep Learning & Artificial Intelligence.
-- 👯 I’m looking to collaborate on open-source frontend web applications and AI/ML projects**.
-- 💬 Ask me about HTML, CSS, JavaScript, AI, ML and Web Development best practices.
-- 🌐 Visit my portfolio: https://rastoginidhi0309.github.io/Portfolio/
-- 📫 How to reach me: nidhiwebdeveloper0309@gmail.com
-
-<br>
-
-### 💻 My Stack: Languages and Tools
-
-| Category | Tools & Technologies |
-| :--- | :--- |
-| **Frontend** | HTML, CSS, JAVASCRIPT,REACT.js|
-| **Backend** | PYTHON |
-| **Databases** | MYSQL, SQLite |
-| **Tools & Platforms** | Git, GitHub, Streamlit, VS Code |
-
-<br>
-
-### 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rastoginidhi0309&show_icons=true&theme=vue&hide_border=true" alt="GitHub Stats" />
-  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rastoginidhi0309&layout=compact&theme=vue&hide_border=true" alt="Top Languages" />
-</p>
+- 🎓 BCA (2023–2026), Modern Girl's College of Professional Studies, Lucknow
+- 📊 Interested in data analysis, reporting and business intelligence
+- 🧹 Hands-on with data cleaning, data visualization, KPI reports and dashboards
+- 💻 Also familiar with HTML, CSS, JavaScript and basic React.js
+- 🎯 Looking for entry-level roles as a **Data Analyst** or **MIS Executive**
+- 📍 Based in Lucknow, open to Noida, Delhi and Gurugram
 
 ---
 
-### 🤝 Connect with me
+### 💻 Skills & Technologies
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)]([linkedin.com/in/nidhi-rastogi-984a58350])
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:[nidhiwebdeveloper0309@gmail.com])
+| Category | Skills |
+|---|---|
+| Data Analytics | Data Analysis, Data Cleaning, Data Visualization, Dashboard Development, KPI Analysis, Reporting |
+| MS Excel | Pivot Tables, VLOOKUP, HLOOKUP, Conditional Formatting, Charts & Graphs, Data Validation |
+| BI Tool | Power BI |
+| Database | SQL, MySQL, Joins, Subqueries, Aggregate Functions |
+| Programming | Python (data analysis), HTML, CSS, JavaScript |
+| Tools | Git, GitHub, MS Word, MS PowerPoint, Canva |
+
+---
+
+### 📂 Projects
+
+#### 1. Zomato Bangalore Restaurant Data Analysis
+**Tools:** MS Excel, Data Cleaning, Data Visualization
+
+- Analyzed a dataset of 5,000+ restaurant records
+- Cleaned and preprocessed the data for accurate analysis
+- Identified trends in ratings, locations and customer preferences
+- Built dashboards, charts and KPI-based reports to support decisions
+
+<!-- Add 1-2 real findings and dashboard screenshots here, e.g. top-rated areas, popular cuisines -->
+
+🔗 [View Project](https://github.com/rastoginidhi0309/Zomato-Data-Analysis)
+
+#### 2. AI Career Advisor
+**Tools:** HTML, CSS, JavaScript
+
+- Built a responsive web app that collects user details through forms
+- Implemented dynamic, JavaScript-based interactions
+- Shows career guidance based on the user's inputs
+
+🔗 [View Project](https://github.com/rastoginidhi0309/career-advisor-ai)
+
+#### 3. AI Healthcare Assistant
+**Tools:** HTML, CSS, JavaScript
+
+- Designed an interactive and responsive healthcare assistance interface
+- Organized and presented user information in a structured way
+- Focused on clean data collection and user experience
+
+🔗 [View Project](https://github.com/rastoginidhi0309/AI_Healthcare_Assistant)
+
+---
+
+### 🏢 Internships
+
+- **Artificial Intelligence / Machine Learning Intern** (Jan 2026 – Mar 2026)
+- **Web Development Intern** (Oct 2025 – Nov 2025)
+- **Data Science Intern** (Jan 2025)
+- **React Frontend Development Intern** (Jul 2024 – Aug 2024)
+
+---
+
+### 📜 Certifications
+
+- Master Microsoft Power BI – Alison
+- Generative AI Literacy – SkillQuest
+- AI and Cybersecurity Awareness – TCS iON
+- GenAI & Cyber Security Workshop – DigiCoders Technologies
+- Certificate of Merit – Naukri Campus Young Turks 2025
+- MetaCod – COMPOSIT 31st Edition, IIT Kharagpur
+
+---
+
+### 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/nidhi-rastogi-984a58350/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:nidhiwebdeveloper0309@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail" />
+  </a>
+  <a href="https://github.com/rastoginidhi0309">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
