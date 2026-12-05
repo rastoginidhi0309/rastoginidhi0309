@@ -56,15 +56,16 @@
 🔗 [View Project](https://github.com/rastoginidhi0309/career-advisor-ai)
 
 
-**COVID-19 Analysis Dashboard**
+**3.COVID-19 Analysis Dashboard**
 **Tools**: Python, Pandas, NumPy, SQL, SQLite, Chart.js
 - Analyzed COVID-19 sample data covering 8 countries.
 - Cleaned and processed 8,768 records using Python and Pandas.
 - Created country-wise summaries and stored processed data in SQLite.
 - Built an interactive dashboard to visualize cases, deaths and recovery trends.
-🔗 View Project
+  
+🔗 [View Project](https://github.com/rastoginidhi0309/Covid19-analysis-dashboard)
 
-#### 3. AI Healthcare Assistant
+#### 4. AI Healthcare Assistant
 **Tools:** HTML, CSS, JavaScript
 
 - Designed an interactive and responsive healthcare assistance interface
